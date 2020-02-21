@@ -1,1 +1,3 @@
 My customer is using the data warehouse to find applications and packages that are deployed to collections. The current data warehouse reports don't allow filtering by collections, I took the canned report and modified it to accepted the collection and added a summary page as the first report. The summary will give you the numbers for the deployment to the collections and you can then drill down into the second report to find the details of what is missing, successful, or failed. You should be able to import the files and run them as they are. If you have any questions please let me know.
+
+[Download Here](https://github.com/mattnovitsch/SCCM/blob/master/Application%20deployment%20%20With%20Dropdown.zip)

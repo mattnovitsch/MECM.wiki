@@ -39,3 +39,5 @@ GO<br>
 --Deletes the database from SQL Server<br>
 Drop database [SCCM_PBI_Reporting]<br>
 */<br>
+
+[Offline Instructions](https://github.com/mattnovitsch/SCCM/blob/master/SCCMAdministratorDashboard.docx)

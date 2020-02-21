@@ -14,10 +14,9 @@ Vui.title like ‘%Cumulative Update for Windows%’ and <br>
 Vui.title like ‘%Adobe%’ and <br><br>
 
 Finally, you will need to run the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) on the CAS/Primary database server. This script creates a database called SCCM_PBI_Reporting and then creates the tables and stored procedure needed to run the SCCM Administrator Dashboard in Power BI so you will need admin rights to create those on the database. <br><br>
- 
 **Using the dashboard:**<br>
 Once the script has ran successfully on, make sure you have Power BI Desktop x64 installed (Version: 2.67.5404.581 64-bit (March 2019)). Open [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit), the first thing that you will see is the Welcome to Power BI Desktop. Please create an account or sign in if you already have one.<br>
-<br> 
+<br>
 Once logged in a window will appear asking for your server and database, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is SCCM_PBI_Reporting).<br>
 <br> 
 Once you click load, you may be prompted with the message box stating the Native Database query needs approval to run. Click run to continue, if you do not click run the data will not load in the database. It should appear no more than 3 times (one for each query).<br> 

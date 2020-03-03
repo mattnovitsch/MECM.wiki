@@ -12,20 +12,25 @@ This is meant to be used for SCCM Administrator overview along with some details
 **How to install:**<br>
 First thing we need to do is get the collection(s) that you are targeting with your software update groups. Open the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) file in SQL Server Management Studio or your preferred SQL Editor. You will need to change the FILENAME path to your desired location. Change NOV000015 to the collection(s) of your workstations. Change NOV000016 to the collection(s) of your servers. Change SMSDM003 to the collection(s) of your Windows Defender and other updates. Please note if you want to add more than one collection for your workstations add a comma between the two collections. An example of multiple collections is below.<br><br>
 
-**Example:** <br>
-vFCM.CollectionID in(‘NOV000015’,’NOV000029’,’NOV000190’)<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example:** <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;vFCM.CollectionID in(‘NOV000015’,’NOV000029’,’NOV000190’)<br><br>
 
 Originally, I had the query limited to just the Cumulative Updates, I have commented those out and allowed everything that is applied to the collection. If you wish to filter the dashboard to certain updates, I have left the code in place so you can uncomment them out and it will work. The lines you want to change for this are just after the comment “This is where you would add the title of the update(s) if you want them filtered”. If you chose to filter on the Cumulative updates just delete the /* and the */. If you want to filter on a list of updates, then you will need to copy the row with the like in it and paste it however many different updates you are looking to filter from. An example of multiple filters of software updates is below.<br><br>
 
-**Example:**<br>
-Vui.title like ‘%Cumulative Update for Windows%’ and <br>
-Vui.title like ‘%Adobe%’ and <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vui.title like ‘%Cumulative Update for Windows%’ and <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vui.title like ‘%Adobe%’ and <br><br>
 
 Finally, you will need to run the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) on the CAS/Primary database server. This script creates a database called SCCM_PBI_Reporting and then creates the tables and stored procedure needed to run the SCCM Administrator Dashboard in Power BI so you will need admin rights to create those on the database. <br><br>
 **Using the dashboard:**<br>
 Once the script has ran successfully on, make sure you have [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494) installed. Open [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit), the first thing that you will see is the Welcome to Power BI Desktop. Please create an account or sign in if you already have one.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-WelcometoPowerBI.JPG)<br>
 <br>
-Once logged in a window will appear asking for your server and database, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is SCCM_PBI_Reporting).<br>
+You will be prompted to validate the DirectQuery in the dashboard, these queries are the ones that pull data about the collections running in your SCCM Production environment. Click Validate if you want to check the queries or click continue to use your existing credentials.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-FilesusesDirectQuery.JPG)<br>
+<br>
+Once logged in a window will appear asking for your server, database, and Production SCCM, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is SCCM_PBI_Reporting). The last is your SCCM Production system should be CM_???.<br>
+
 <br> 
 Once you click load, you may be prompted with the message box stating the Native Database query needs approval to run. Click run to continue, if you do not click run the data will not load in the database. It should appear no more than 3 times (one for each query).<br> 
 <br>

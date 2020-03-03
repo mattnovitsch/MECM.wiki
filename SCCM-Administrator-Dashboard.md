@@ -4,7 +4,7 @@ This dashboard will present the following information:
 * Client Health
 * Installed Server roles across your environment
 * Installed SCCM Server Roles in your SCCM Environment
-* OS verion and build numbers
+* OS Version and build numbers
 * Collection dashboard (credit for this [Matt Balzan](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/sccm-collection-dashboard-report/ba-p/714828)) 
 
 This is meant to be used for SCCM Administrator overview along with some details for the management.<br><br>

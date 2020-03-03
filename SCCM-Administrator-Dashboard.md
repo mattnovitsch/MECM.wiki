@@ -20,7 +20,10 @@ Originally, I had the query limited to just the Cumulative Updates, I have comme
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vui.title like ‘%Cumulative Update for Windows%’ and <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vui.title like ‘%Adobe%’ and <br><br>
-
+You will need to replace NOV in this SQL query to your site code. This can be done in SQL Server Management Studio or your preferred SQL Editor like we did for the FILENAME and the Collection Names. <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example:**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Replace(Left(SiteSystem,CHARINDEX('\"]MSWNET:["SMS_SITE=NOV"]\\',SiteSystem)-1),'["Display=\\',''),
+<br><br>
 Finally, you will need to run the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) on the CAS/Primary database server. This script creates a database called SCCM_PBI_Reporting and then creates the tables and stored procedure needed to run the SCCM Administrator Dashboard in Power BI so you will need admin rights to create those on the database. <br><br>
 **Using the dashboard:**<br>
 Once the script has ran successfully on, make sure you have [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494) installed. Open [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit), the first thing that you will see is the Welcome to Power BI Desktop. Please create an account or sign in if you already have one.<br>
@@ -30,12 +33,31 @@ You will be prompted to validate the DirectQuery in the dashboard, these queries
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-FilesusesDirectQuery.JPG)<br>
 <br>
 Once logged in a window will appear asking for your server, database, and Production SCCM, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is SCCM_PBI_Reporting). The last is your SCCM Production system should be CM_???.<br>
-
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-SCCMAdminDashboard.JPG)
 <br> 
-Once you click load, you may be prompted with the message box stating the Native Database query needs approval to run. Click run to continue, if you do not click run the data will not load in the database. It should appear no more than 3 times (one for each query).<br> 
+Once you click load, you may be prompted with the message box stating the Native Database query needs approval to run. Click run to continue, if you do not click run the data will not load in the database. It should appear no more than 12 times (one for each query).<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-NativeDBQuery.JPG) 
 <br>
-You should be able to see the dashboards if all the changes were made correctly. It should look something like this.<br>
+You should be able to see the dashboards if all the changes were made correctly. Your pages for “all patching”, “workstation patching”, “server patching”, and “other” should look something like this.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-AllPatching.JPG)
+<br>
+Your “ClientHealth” page should look something like this.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Clienthealth.JPG)
+<br>
+Your “Installed Server Roles” page should look something like this.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-InstalledServerRoles.JPG)
+<br>
+Your “Installed SCCM Roles” page should look like this.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-InstalledSCCMRoles.JPG)
+<br>
+Your “OSVerions” page should look like this.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-OSVersions.JPG)
+<br>
+Your “Collections” page should look like this.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Collections.JPG)
+<br>
+Your final 3 collections pages with should look like this one. First one is collections under 10 seconds, the next is between 10 and 20 seconds, and the last one is for collections running longer than 20 seconds.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Collectionsdetails.JPG)
 <br>
 Finally, please remember to save the file to your desired location so you don’t have to make the changes to the template every time. Open your file with the PBI extension next time and click the refresh button, you will be good to go then.
 <br><br>

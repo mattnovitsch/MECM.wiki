@@ -30,6 +30,7 @@ Once logged in a window will appear asking for your server and database, these a
 Once you click load, you may be prompted with the message box stating the Native Database query needs approval to run. Click run to continue, if you do not click run the data will not load in the database. It should appear no more than 3 times (one for each query).<br> 
 <br>
 You should be able to see the dashboards if all the changes were made correctly. It should look something like this.<br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-AllPatching.JPG)
 <br>
 Finally, please remember to save the file to your desired location so you don’t have to make the changes to the template every time. Open your file with the PBI extension next time and click the refresh button, you will be good to go then.
 <br><br>

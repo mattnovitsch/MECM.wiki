@@ -1,5 +1,13 @@
 **Summary:**<br>
-This dashboard will present software updates status for the Collection and provide with the systems that are in that collection. This is meant to be used for management overview along with some details for the system admin to track down problem machines.<br><br>
+This dashboard will present the following information:
+* software updates status for the Collections
+* Client Health
+* Installed Server roles across your environment
+* Installed SCCM Server Roles in your SCCM Environment
+* OS verion and build numbers
+* Collection dashboard (credit for this [Matt Balzan](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/sccm-collection-dashboard-report/ba-p/714828)) 
+
+This is meant to be used for SCCM Administrator overview along with some details for the management.<br><br>
 
 **How to install:**<br>
 First thing we need to do is get the collection(s) that you are targeting with your software update groups. Open the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) file in SQL Server Management Studio or your preferred SQL Editor. You will need to change the FILENAME path to your desired location. Change NOV000015 to the collection(s) of your workstations. Change NOV000016 to the collection(s) of your servers. Change SMSDM003 to the collection(s) of your Windows Defender and other updates. Please note if you want to add more than one collection for your workstations add a comma between the two collections. An example of multiple collections is below.<br><br>

@@ -9,6 +9,12 @@ This dashboard will present the following information:
 
 This is meant to be used for SCCM Administrator overview along with some details for the management.<br><br>
 
+**Prerequisites:**
+* [Configuration Baseline: Installed Server Roles](https://github.com/mattnovitsch/SCCM/wiki/Configuration-Baseline:-Installed-Server-Role)
+* [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494)
+* [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql)
+* [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit)
+
 **How to install:**<br>
 First thing we need to do is get the collection(s) that you are targeting with your software update groups. Open the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) file in SQL Server Management Studio or your preferred SQL Editor. You will need to change the FILENAME path to your desired location. Change NOV000015 to the collection(s) of your workstations. Change NOV000016 to the collection(s) of your servers. Change SMSDM003 to the collection(s) of your Windows Defender and other updates. Please note if you want to add more than one collection for your workstations add a comma between the two collections. An example of multiple collections is below.<br><br>
 

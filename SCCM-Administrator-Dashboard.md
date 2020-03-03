@@ -40,31 +40,31 @@ You will be prompted to validate the DirectQuery in the dashboard, these queries
 <br>
 Once logged in a window will appear asking for your server, database, and Production SCCM, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is SCCM_PBI_Reporting). The last is your SCCM Production system should be CM_???.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-SCCMAdminDashboard.JPG)
-<br> 
+<br><br> 
 Once you click load, you may be prompted with the message box stating the Native Database query needs approval to run. Click run to continue, if you do not click run the data will not load in the database. It should appear no more than 12 times (one for each query).<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-NativeDBQuery.JPG) 
 <br>
 You should be able to see the dashboards if all the changes were made correctly. Your pages for “all patching”, “workstation patching”, “server patching”, and “other” should look something like this.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-AllPatching.JPG)
-<br>
+<br><br>
 Your “ClientHealth” page should look something like this.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Clienthealth.JPG)
-<br>
+<br><br>
 Your “Installed Server Roles” page should look something like this.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-InstalledServerRoles.JPG)
-<br>
+<br><br>
 Your “Installed SCCM Roles” page should look like this.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-InstalledSCCMRoles.JPG)
-<br>
+<br><br>
 Your “OSVerions” page should look like this.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-OSVersions.JPG)
-<br>
+<br><br>
 Your “Collections” page should look like this.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Collections.JPG)
-<br>
+<br><br>
 Your final 3 collections pages with should look like this one. First one is collections under 10 seconds, the next is between 10 and 20 seconds, and the last one is for collections running longer than 20 seconds.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Collectionsdetails.JPG)
-<br>
+<br><br>
 Finally, please remember to save the file to your desired location so you don’t have to make the changes to the template every time. Open your file with the PBI extension next time and click the refresh button, you will be good to go then.
 <br><br>
 **How to uninstall:**<br>

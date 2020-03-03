@@ -1,6 +1,6 @@
 **Summary:**<br>
 This dashboard will present the following information:
-* software updates status for the Collections
+* Software Updates status via Collections
 * Client Health
 * Installed Server roles across your environment
 * Installed SCCM Server Roles in your SCCM Environment

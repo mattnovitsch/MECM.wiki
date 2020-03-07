@@ -29,10 +29,7 @@ Originally, I had the query limited to just the Cumulative Updates, I have comme
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example:**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vui.title like ‘%Cumulative Update for Windows%’ and <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vui.title like ‘%Adobe%’ and <br><br>
-You will need to replace NOV in this SQL query to your site code. This can be done in SQL Server Management Studio or your preferred SQL Editor like we did for the FILENAME and the Collection Names. <br><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example:**<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Replace(Left(SiteSystem,CHARINDEX('\"]MSWNET:["SMS_SITE=NOV"]\\',SiteSystem)-1),'["Display=\\',''),
-<br><br>
+
 Finally, you will need to run the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) on the CAS/Primary database server. This script creates a database called SCCM_PBI_Reporting and then creates the tables and stored procedure needed to run the SCCM Administrator Dashboard in Power BI so you will need admin rights to create those on the database. <br><br>
 **Using the dashboard:**<br>
 Once the script has ran successfully on, make sure you have [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494) installed. Open [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit), the first thing that you will see is the Welcome to Power BI Desktop. Please create an account or sign in if you already have one.<br>

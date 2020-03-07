@@ -1,3 +1,6 @@
+**Updated 3/7/2020**<BR>
+Fixes: I had to fix the SCCM Installed Roles as it was getting errors when there was more than one site code. I believe this has been fixed now. Please redownload the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) and [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit) again for the correction.<BR>
+
 **Summary:**<br>
 This dashboard will present the following information:
 * Software Updates status via Collections

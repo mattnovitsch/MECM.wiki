@@ -86,6 +86,8 @@ Your "SystemSecurity" page displays the following information:<br>
 * Bitlocker <br>
 * Credguard Status <br>
 <br>
+
+
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-SystemSecurity.png)
 <br>
 Your "Bitlocker" page displays the current status of your bitlocker for workstations in your environment.<br>

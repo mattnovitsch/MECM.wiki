@@ -5,11 +5,6 @@ Fixes: Small changes to the titles of some of the tiles.<BR>
 * System Security Page <BR>
 * Bitlocker Page <BR>
 <BR>
-**Updated 3/7/2020**<BR>
-Fixes: I found the Collection pages were not displaying the graphs correctly. I have correct those. The [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit) is the only file that is updated.<BR>
-<BR>
-**Updated 3/7/2020**<BR>
-Fixes: I had to fix the SCCM Installed Roles as it was getting errors when there was more than one site code. I believe this has been fixed now. Please redownload the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) and [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit) again for the correction.<BR>
 
 **Summary:**<br>
 This dashboard will present the following information:

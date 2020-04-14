@@ -1,3 +1,10 @@
+**Updated 4/14/2020**<BR>
+Fixes: Small changes to the titles of some of the tiles.<BR>
+<BR>
+**Feature Add:**<BR>
+* System Security Page <BR>
+* Bitlocker Page <BR>
+<BR>
 **Updated 3/7/2020**<BR>
 Fixes: I found the Collection pages were not displaying the graphs correctly. I have correct those. The [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit) is the only file that is updated.<BR>
 <BR>
@@ -12,6 +19,8 @@ This dashboard will present the following information:
 * Installed SCCM Server Roles in your SCCM Environment
 * OS Version and build numbers
 * Collection dashboard (credit for this [Matt Balzan](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/sccm-collection-dashboard-report/ba-p/714828)) 
+* System Security
+* Bitlocker Status
 
 This is meant to be used for SCCM Administrator overview along with some details for the management.<br><br>
 
@@ -20,6 +29,7 @@ This is meant to be used for SCCM Administrator overview along with some details
 * [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494)
 * [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql)
 * [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit)
+* SCCM 1910 with Bitlocker Management turned on and deployed to workstation collections will be required for the Bitlocker page to work
 
 **How to install:**<br>
 First thing we need to do is get the collection(s) that you are targeting with your software update groups. Open the [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) file in SQL Server Management Studio or your preferred SQL Editor. You will need to change the FILENAME path to your desired location. Change NOV000015 to the collection(s) of your workstations. Change NOV000016 to the collection(s) of your servers. Change SMSDM003 to the collection(s) of your Windows Defender and other updates. Please note if you want to add more than one collection for your workstations add a comma between the two collections. An example of multiple collections is below.<br><br>
@@ -65,9 +75,23 @@ Your “OSVerions” page should look like this.<br>
 Your “Collections” page should look like this.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Collections.JPG)
 <br><br>
-Your final 3 collections pages with should look like this one. First one is collections under 10 seconds, the next is between 10 and 20 seconds, and the last one is for collections running longer than 20 seconds.<br>
+Your next three pages are 3 collections pages with should look like this one. First one is collections under 10 seconds, the next is between 10 and 20 seconds, and the last one is for collections running longer than 20 seconds.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Collectionsdetails.JPG)
 <br><br>
+Your "SystemSecurity" page displays the following information:<br>
+* UEFI <br>
+* Secure Boot <br>
+* TPM <br>
+* Virtualization-Based Security (VBS) <br>
+* Bitlocker <br>
+* Credguard Status <br>
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-SystemSecurity.png)
+<br>
+Your "Bitlocker" page displays the current status of your bitlocker for workstations in your environment.<br>
+
+
+![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-Bitlocker.png)
+<br>
 Finally, please remember to save the file to your desired location so you don’t have to make the changes to the template every time. Open your file with the PBI extension next time and click the refresh button, you will be good to go then.
 <br><br>
 **How to uninstall:**<br>

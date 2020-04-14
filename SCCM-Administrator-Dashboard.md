@@ -2,7 +2,7 @@
 Fixes: Small changes to the titles of some of the tiles.<BR>
 <BR>
 **Feature Add:**<BR>
-* System Security Page <BR>
+* System Security Page (Special thanks to Brandon McMillan for providing the queries for this)<BR>
 * Bitlocker Page <BR>
 <BR>
 

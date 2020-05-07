@@ -1,3 +1,18 @@
+**Updated 5/7/2020**<BR>
+Fixes: <BR>
+* Changed the OS build number to the OS Version number that is more user friendly.<BR>
+* Corrected the Bitlocker AutoUnlock and Protection Status tiles was calculating the wrong number. <BR>
+<BR>
+The template is the only thing that was updated. You only need to download the template again to get the corrections.<BR>
+<BR>
+<BR>
+
+**Feature Add:**<BR>
+* System Security Page (Special thanks to Brandon McMillan for providing the queries for this)<BR>
+* Bitlocker Page <BR>
+<BR>
+
+
 **Updated 4/14/2020**<BR>
 Fixes: Small changes to the titles of some of the tiles.<BR>
 <BR>

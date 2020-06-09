@@ -1,5 +1,5 @@
 **Updated 6/9/2020**<BR>
-Fixes: <BR>
+New Features: <BR>
 * [SQL Stored Procedure Update](https://github.com/mattnovitsch/SCCM/wiki/SCCM-Administrator-Dashboard---SQL-Update)<BR>
 &nbsp;&nbsp;**Please Note if you are downloading this for the first time you won't need to update this.**
 * Updated [Configuration Baseline: Installed Server Roles](https://github.com/mattnovitsch/SCCM/wiki/Configuration-Baseline:-Installed-Server-Role)

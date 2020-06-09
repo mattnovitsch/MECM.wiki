@@ -3,6 +3,19 @@ Fixes: <BR>
 * [SQL Stored Procedure Update](https://github.com/mattnovitsch/SCCM/wiki/SCCM-Administrator-Dashboard---SQL-Update)<BR>
 &nbsp;&nbsp;**Please Note if you are downloading this for the first time you won't need to update this.**
 * Updated [Configuration Baseline: Installed Server Roles](https://github.com/mattnovitsch/SCCM/wiki/Configuration-Baseline:-Installed-Server-Role)
+The baseline now checks for the following:
+1. SQL Server
+2. SQL Server Agent
+3. SQL Server Reporting Services
+4. SQL Server CEIP Service
+5. SQL Server VSS Writer
+6. McAfee Agent Service
+7. McAfee RSD Sensor
+8. McAfee DLP Endpoint Service
+9. McAfee Firewall Core Service
+10. Windows Defender Firewall
+11. Windows Defender Antivirus Network Inspection Service
+12. Windows Defender Antivirus Service
 
 **Summary:**<br>
 This dashboard will present the following information:

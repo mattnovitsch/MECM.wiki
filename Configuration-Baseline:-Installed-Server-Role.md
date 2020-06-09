@@ -99,6 +99,19 @@ Please allow 7 days of running before checking the report, if you changed the si
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;29. Windows Deployment Services<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;30. Windows Server Update Services<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;31. Work Folders<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;32. SQL Server<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;33. SQL Server Agent<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;34. SQL Server Reporting Services<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;35. SQL Server CEIP Service<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;36. SQL Server VSS Writer<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;37. McAfee Agent Service<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;38. McAfee RSD Sensor<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;39. McAfee DLP Endpoint Service<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;40. McAfee Firewall Core Service<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;41. Windows Defender Firewall<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;42. Windows Defender Antivirus Network Inspection Service<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;43. Windows Defender Antivirus Service<BR>
+
 <BR>
 &nbsp;&nbsp;3.3	Download Configuration Baseline<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. https://github.com/mattnovitsch/SCCM/blob/master/Installed%20Server%20Roles.cab

@@ -2,8 +2,6 @@
 I have made a major change in the way the collections reporting is done. Please uninstall the database and start over. The reason for this change is due to the Power BI Desktop Reporting Server version. This file is now compatible with both versions of Power BI Desktop.
 
 New Features: <BR>
-* [SQL Stored Procedure Update](https://github.com/mattnovitsch/SCCM/wiki/SCCM-Administrator-Dashboard---SQL-Update)<BR>
-&nbsp;&nbsp;**Please Note if you are downloading this for the first time you won't need to update this.**
 * Updated [Configuration Baseline: Installed Server Roles](https://github.com/mattnovitsch/SCCM/wiki/Configuration-Baseline:-Installed-Server-Role)
 The baseline now checks for the following:
 1. SQL Server

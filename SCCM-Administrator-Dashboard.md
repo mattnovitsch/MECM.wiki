@@ -33,7 +33,7 @@ This is meant to be used for SCCM Administrator overview along with some details
 **Prerequisites:**
 * [Configuration Baseline: Installed Server Roles](https://github.com/mattnovitsch/SCCM/wiki/Configuration-Baseline:-Installed-Server-Role)
 * [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494) or [Power BI Report Server](https://powerbi.microsoft.com/en-us/report-server/)<BR>
-&nbsp;&nbsp;**Please Note: Power BI Report Server is available through two different licenses: Power BI Premium and SQL Server Enterprise Edition with Software Assurance.** <BR>
+&nbsp;&nbsp;**Please Note: [Power BI Report Server](https://docs.microsoft.com/en-us/power-bi/report-server/install-report-server) is available through two different licenses: Power BI Premium and SQL Server Enterprise Edition with Software Assurance.** <BR>
 * [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql)
 * [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit)
 * SCCM 1910 with Bitlocker Management turned on and deployed to workstation collections will be required for the Bitlocker page to work

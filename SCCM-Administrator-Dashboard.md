@@ -1,4 +1,6 @@
-**Updated 6/9/2020**<BR>
+**Updated 6/10/2020**<BR>
+I have made a major change in the way the collections reporting is done. Please uninstall the database and start over. The reason for this change is due to the Power BI Desktop Reporting Server version. This file is now compatible with both versions of Power BI Desktop.
+
 New Features: <BR>
 * [SQL Stored Procedure Update](https://github.com/mattnovitsch/SCCM/wiki/SCCM-Administrator-Dashboard---SQL-Update)<BR>
 &nbsp;&nbsp;**Please Note if you are downloading this for the first time you won't need to update this.**
@@ -32,7 +34,8 @@ This is meant to be used for SCCM Administrator overview along with some details
 
 **Prerequisites:**
 * [Configuration Baseline: Installed Server Roles](https://github.com/mattnovitsch/SCCM/wiki/Configuration-Baseline:-Installed-Server-Role)
-* [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494)
+* [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494) or [Power BI Report Server](https://powerbi.microsoft.com/en-us/report-server/)<BR>
+&nbsp;&nbsp;**Please Note: Power BI Report Server is available through two different licenses: Power BI Premium and SQL Server Enterprise Edition with Software Assurance.** <BR>
 * [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql)
 * [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit)
 * SCCM 1910 with Bitlocker Management turned on and deployed to workstation collections will be required for the Bitlocker page to work

@@ -56,9 +56,6 @@ Finally, you will need to run the [SCCM Administrator Dashboard.sql](https://git
 Once the script has ran successfully on, make sure you have [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494) installed. Open [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit), the first thing that you will see is the Welcome to Power BI Desktop. Please create an account or sign in if you already have one.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-WelcometoPowerBI.JPG)<br>
 <br>
-You will be prompted to validate the DirectQuery in the dashboard, these queries are the ones that pull data about the collections running in your SCCM Production environment. Click Validate if you want to check the queries or click continue to use your existing credentials.<br>
-![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-FilesusesDirectQuery.JPG)<br>
-<br>
 Once logged in a window will appear asking for your server, database, and Production SCCM, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is SCCM_PBI_Reporting). The last is your SCCM Production system should be CM_???.<br>
 ![](https://github.com/mattnovitsch/SCCM/blob/master/SCCM-AD-SCCMAdminDashboard.JPG)
 <br><br> 

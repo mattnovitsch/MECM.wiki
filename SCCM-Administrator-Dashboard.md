@@ -34,7 +34,6 @@ This dashboard will present the following information:
 This is meant to be used for SCCM Administrator overview along with some details for the management.<br><br>
 
 **Prerequisites:**
-* [Configuration Baseline: Installed Server Roles](https://github.com/mattnovitsch/SCCM/wiki/Configuration-Baseline:-Installed-Server-Role)
 * [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494) or [Power BI Report Server](https://powerbi.microsoft.com/en-us/report-server/)<BR>
 &nbsp;&nbsp;**Please Note: [Power BI Report Server](https://docs.microsoft.com/en-us/power-bi/report-server/install-report-server) is available through two different licenses: Power BI Premium and SQL Server Enterprise Edition with Software Assurance.** <BR>
 * [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql)

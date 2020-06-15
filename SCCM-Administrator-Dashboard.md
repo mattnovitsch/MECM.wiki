@@ -1,4 +1,4 @@
-**Updated 6/15/2020**<BR>
+**Last Updated 6/15/2020**<BR>
 I have made a major change in the way the collections reporting is done. Please uninstall the database and start over. The reason for this change is due to the Power BI Desktop Reporting Server version. This file is now compatible with both versions of Power BI Desktop. Please download both [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql) and [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit). Thank you and sorry for the extra work but it should help long term for management and updates.
 
 New Features: <BR>

@@ -16,6 +16,9 @@ The baseline now checks for the following:
 10. Windows Defender Firewall
 11. Windows Defender Antivirus Network Inspection Service
 12. Windows Defender Antivirus Service
+<BR><BR>
+* SHA256 and Bitlocker Conversion Status from [Configuration Baseline: Workstation Baseline](https://github.com/mattnovitsch/SCCM/blob/master/Workstation%20Baseline.cab)
+<BR><BR>
 
 **Summary:**<br>
 This dashboard will present the following information:

@@ -40,7 +40,7 @@ This is meant to be used for SCCM Administrator overview along with some details
 * [SCCM Administrator Dashboard.sql](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.sql)
 * [SCCM Administrator Dashboard.pbit](https://github.com/mattnovitsch/SCCM/blob/master/SCCM%20Administrator%20Dashboard.pbit)
 * SCCM 1910 with Bitlocker Management turned on and deployed to workstation collections will be required for the Bitlocker page to work
-* Enabled Device Guard in [Hardware Inventory](https://techcommunity.microsoft.com/t5/configuration-manager-archive/managing-windows-10-device-guard-with-configuration-manager/ba-p/273780)
+* Enabled [Device Guard](https://github.com/mattnovitsch/SCCM/blob/master/Device%20Guard.mof) in [Hardware Inventory](https://techcommunity.microsoft.com/t5/configuration-manager-archive/managing-windows-10-device-guard-with-configuration-manager/ba-p/273780)
 * [Configuration Baseline: Installed Server Role](https://github.com/mattnovitsch/SCCM/wiki/Configuration-Baseline:-Installed-Server-Role)
 * [Configuration Baseline: Workstation Baseline](https://github.com/mattnovitsch/SCCM/blob/master/Workstation%20Baseline.cab)
 

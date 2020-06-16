@@ -120,5 +120,5 @@ GO<br>
 Drop database [SCCM_PBI_Reporting]<br>
 */<br>
 
-[SCCM Administrator Training Video](https://youtu.be/TlT8XOfR19M)
+[SCCM Administrator Training Video](https://youtu.be/TlT8XOfR19M) <BR> <BR>
 [Offline Instructions](https://github.com/mattnovitsch/SCCM/blob/master/SCCMAdministratorDashboard.docx)

@@ -63,34 +63,34 @@ Once the script has ran successfully on, make sure you have [PowerBI Desktop x64
 
 <br>
 
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-WelcometoPowerBI.JPG)<br>
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-WelcometoPowerBI.JPG)<br>
 <br>
 Once logged in a window will appear asking for your server, database, and Production MECM, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is MECM_PBI_Reporting). The last is your MECM Production system should be CM_???.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-MECMAdminDashboard.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-MECMAdminDashboard.JPG)
 <br><br> 
 Once you click load, you may be prompted with the message box stating the Native Database query needs approval to run. Click run to continue, if you do not click run the data will not load in the database. It should appear no more than 12 times (one for each query).<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-NativeDBQuery.JPG) 
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-NativeDBQuery.JPG) 
 <br>
 You should be able to see the dashboards if all the changes were made correctly. Your pages for “all patching”, “workstation patching”, “server patching”, and “other” should look something like this.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-AllPatching.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AllPatching.JPG)
 <br><br>
 Your “ClientHealth” page should look something like this.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-Clienthealth.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Clienthealth.JPG)
 <br><br>
 Your “Installed Server Roles” page should look something like this.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-InstalledServerRoles.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-InstalledServerRoles.JPG)
 <br><br>
 Your “Installed MECM Roles” page should look like this.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-InstalledMECMRoles.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-InstalledMECMRoles.JPG)
 <br><br>
 Your “OSVerions” page should look like this.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-OSVersions.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-OSVersions.JPG)
 <br><br>
 Your “Collections” page should look like this.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-Collections.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Collections.JPG)
 <br><br>
 Your next three pages are 3 collections pages with should look like this one. First one is collections under 10 seconds, the next is between 10 and 20 seconds, and the last one is for collections running longer than 20 seconds.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-Collectionsdetails.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Collectionsdetails.JPG)
 <br><br>
 Your "SystemSecurity" page displays the following information:<br>
 * UEFI <br>
@@ -102,12 +102,12 @@ Your "SystemSecurity" page displays the following information:<br>
 <br>
 
 
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-SystemSecurity.png)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-SystemSecurity.jpg)
 <br>
 Your "Bitlocker" page displays the current status of your bitlocker for workstations in your environment.<br>
 
 
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AD-Bitlocker.png)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Bitlocker.jpg)
 <br>
 Finally, please remember to save the file to your desired location so you don’t have to make the changes to the template every time. Open your file with the PBI extension next time and click the refresh button, you will be good to go then.
 <br><br>

@@ -102,7 +102,7 @@ Your "SystemSecurity" page displays the following information:<br>
 <br>
 
 
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-SystemSecurity.jpg)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-SystemSecurity.JPG)
 <br>
 Your "Bitlocker" page displays the current status of your bitlocker for workstations in your environment.<br>
 

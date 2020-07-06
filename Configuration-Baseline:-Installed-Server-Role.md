@@ -11,7 +11,7 @@ Version 1.0<BR>
 <BR>
 1 Background<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1 Synopsis<BR>
-Importing the Installed Server Roles Compliance Baseline to System Center Configuration Manager (SCCM) to track roles that are on servers in your environment.<BR>
+Importing the Installed Server Roles Compliance Baseline to Microsoft Endpoint Configuration Manager (MECM) to track roles that are on servers in your environment.<BR>
 2 Importing the Configuration Baseline into Configuration Manager<BR>
 &nbsp;&nbsp;2.1	Steps required<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.Download Installed Server Roles.cab<BR>
@@ -114,7 +114,7 @@ Please allow 7 days of running before checking the report, if you changed the si
 
 <BR>
 &nbsp;&nbsp;3.3	Download Configuration Baseline<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. https://github.com/mattnovitsch/SCCM/blob/master/Installed%20Server%20Roles.cab
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. https://github.com/mattnovitsch/MECM/blob/master/Installed%20Server%20Roles.cab
 
 
-[Offline Instructions](https://github.com/mattnovitsch/SCCM/blob/master/ImportingInstalledRolesCBintoSCCM.docx)
+[Offline Instructions](https://github.com/mattnovitsch/MECM/blob/master/ImportingInstalledRolesCBintoMECM.docx)

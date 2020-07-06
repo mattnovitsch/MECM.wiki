@@ -107,7 +107,7 @@ Your "SystemSecurity" page displays the following information:<br>
 Your "Bitlocker" page displays the current status of your bitlocker for workstations in your environment.<br>
 
 
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Bitlocker.jpg)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Bitlocker.JPG)
 <br>
 Finally, please remember to save the file to your desired location so you don’t have to make the changes to the template every time. Open your file with the PBI extension next time and click the refresh button, you will be good to go then.
 <br><br>

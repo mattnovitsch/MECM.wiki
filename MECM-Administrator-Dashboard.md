@@ -1,24 +1,6 @@
-**Last Updated 6/15/2020**<BR>
-I have made a major change in the way the collections reporting is done. Please uninstall the database and start over. The reason for this change is due to the Power BI Desktop Reporting Server version. This file is now compatible with both versions of Power BI Desktop. Please download both [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql) and [MECM Administrator Dashboard.pbit](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.pbit). Thank you and sorry for the extra work but it should help long term for management and updates.
-
-New Features: <BR>
-* Updated [Configuration Baseline: Installed Server Roles](https://github.com/mattnovitsch/MECM/wiki/Configuration-Baseline:-Installed-Server-Role)
-The baseline now checks for the following:
-1. SQL Server
-2. SQL Server Agent
-3. SQL Server Reporting Services
-4. SQL Server CEIP Service
-5. SQL Server VSS Writer
-6. McAfee Agent Service
-7. McAfee RSD Sensor
-8. McAfee DLP Endpoint Service
-9. McAfee Firewall Core Service
-10. Windows Defender Firewall
-11. Windows Defender Antivirus Network Inspection Service
-12. Windows Defender Antivirus Service
-<BR><BR>
-* SHA256 and Bitlocker Conversion Status from [Configuration Baseline: Workstation Baseline](https://github.com/mattnovitsch/MECM/blob/master/Workstation%20Baseline.cab)
-<BR><BR>
+**Last Updated 8/03/2020**<BR>
+I have changed the name from System Center Configuration Manager to Microsoft Endpoint Configuration Manager. I have updated the [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql)
+and the [MECM Administrator Dashboard.pbit](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.pbit) as part of this change. I also made some minor changes to the Template when it comes to have Zero values. It will now display 0 instead of the word (Blank). 
 
 **Summary:**<br>
 This dashboard will present the following information:

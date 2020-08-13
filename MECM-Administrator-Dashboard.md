@@ -1,4 +1,4 @@
-**Last Updated 8/03/2020**<BR>
+**Last Updated 8/13/2020**<BR>
 I have changed the name from System Center Configuration Manager to Microsoft Endpoint Configuration Manager. I have updated the [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql)
 and the [MECM Administrator Dashboard.pbit](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.pbit) as part of this change. I also made some minor changes to the Template when it comes to have Zero values. It will now display 0 instead of the word (Blank). 
 
@@ -20,10 +20,8 @@ This is meant to be used for MECM Administrator overview along with some details
 &nbsp;&nbsp;**Please Note: [Power BI Report Server](https://docs.microsoft.com/en-us/power-bi/report-server/install-report-server) is available through two different licenses: Power BI Premium and SQL Server Enterprise Edition with Software Assurance.** <BR>
 * [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql)
 * [MECM Administrator Dashboard.pbit](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.pbit)
-* MECM 1910 with Bitlocker Management turned on and deployed to workstation collections will be required for the Bitlocker page to work
 * Enabled [Device Guard](https://github.com/mattnovitsch/MECM/blob/master/Device%20Guard.mof) in [Hardware Inventory](https://techcommunity.microsoft.com/t5/configuration-manager-archive/managing-windows-10-device-guard-with-configuration-manager/ba-p/273780)
-* [Configuration Baseline: Installed Server Role](https://github.com/mattnovitsch/MECM/wiki/Configuration-Baseline:-Installed-Server-Role)
-* [Configuration Baseline: Workstation Baseline](https://github.com/mattnovitsch/MECM/blob/master/Workstation%20Baseline.cab)
+* [Dashboard Workstation Configuration Items](https://github.com/mattnovitsch/MECM/blob/master/Dashboard%20Workstation%20Configuration%20Items.cab)
 
 **How to install:**<br>
 First thing we need to do is get the collection(s) that you are targeting with your software update groups. Open the [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql) file in SQL Server Management Studio or your preferred SQL Editor. You will need to change the FILENAME path to your desired location. Select **Edit > Find and Replace > Quick Replace**. In the **Find...** box put in CM_NOV which is my MECM lab database. In the **Replace...** box put in your MECM Database name, this should be CM_ plus your site code. Click the **Replace All** button the right of the tab(there should be 58 items replaced). Change NOV000015 to the collection(s) of your workstations. Change NOV000016 to the collection(s) of your servers. Change SMSDM003 to the collection(s) of your Windows Defender and other updates. Please note if you want to add more than one collection for your workstations add a comma between the two collections. An example of multiple collections is below.<br><br>

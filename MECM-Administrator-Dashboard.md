@@ -12,6 +12,10 @@ This dashboard will present the following information:
 * Collection dashboard (credit for this [Matt Balzan](https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/MECM-collection-dashboard-report/ba-p/714828)) 
 * System Security
 * Bitlocker Status
+* Deployed Configuration Baseline and Configuration Items
+* Default Hardware Inventory and Custom Hardware Inventory
+* List of Maintenance Tasks and schedules
+* Application Summary
 
 This is meant to be used for MECM Administrator overview along with some details for the management.<br><br>
 
@@ -37,16 +41,8 @@ Originally, I had the query limited to just the Cumulative Updates, I have comme
 
 Finally, you will need to run the [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql) on the CAS/Primary database server. This script creates a database called MECM_PBI_Reporting and then creates the tables and stored procedure needed to run the MECM Administrator Dashboard in Power BI so you will need admin rights to create those on the database. <br><br>
 **Using the dashboard:**<br>
-Once the script has ran successfully on, make sure you have [PowerBI Desktop x64](https://www.microsoft.com/en-us/download/details.aspx?id=58494) installed. Open [MECM Administrator Dashboard.pbit](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.pbit), the first thing that you will see is the Welcome to Power BI Desktop. Please create an account or sign in if you already have one.<BR> 
-
-**Please note this step is not required if you are using the Power BI Reporting Server version.**
-
-<br>
-
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-WelcometoPowerBI.JPG)<br>
-<br>
-Once logged in a window will appear asking for your server, database, and Production MECM, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is MECM_PBI_Reporting). The last is your MECM Production system should be CM_???.<br>
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-MECMAdminDashboard.JPG)
+Once the script has ran successfully on, make sure you have PowerBI installed. Open [MECM Administrator Dashboard.pbit](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.pbit), the first thing that you will see is a window asking for your server, database, and Production MECM, these are parameters for all the queries.  The first parameter is your SQL Server of your CAS/Primary. The second parameter is your database of your CAS/Primary (Default is MECM_PBI_Reporting). The last is your MECM Production system should be CM_???.<br>
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Prompt.JPG)
 <br><br> 
 Once you click load, you may be prompted with the message box stating the Native Database query needs approval to run. Click run to continue, if you do not click run the data will not load in the database. It should appear no more than 12 times (one for each query).<br>
 ![](https://github.com/mattnovitsch/MECM/blob/master/MECM-NativeDBQuery.JPG) 
@@ -88,6 +84,26 @@ Your "Bitlocker" page displays the current status of your bitlocker for workstat
 
 
 ![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Bitlocker.JPG)
+<br>
+Your "Baseline & Items" page displays the current status of your configuration baselines and configuration items deployed to your collections in your environment.<br>
+
+
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Baseline.JPG)
+<br>
+Your "HWInventoryEnabled" page displays the current status of your hardware inventory and any customizations that you have deployed to your collections in your environment.<br>
+
+
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-HWInventory.JPG)
+<br>
+Your "MaintenanceTasks" page displays the current status of your maintenance tasks in your environment.<br>
+
+
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-Maintenance.JPG)
+<br>
+Your "AppSummary" page displays the current status of your Applications deployments in your environment.<br>
+
+
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AppSummary.JPG)
 <br>
 Finally, please remember to save the file to your desired location so you don’t have to make the changes to the template every time. Open your file with the PBI extension next time and click the refresh button, you will be good to go then.
 <br><br>

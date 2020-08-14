@@ -121,5 +121,7 @@ GO<br>
 Drop database [MECM_PBI_Reporting]<br>
 */<br>
 
-[MECM Administrator Training Video](https://youtu.be/TlT8XOfR19M) <BR> <BR>
+[MECM Administrator Install Video](https://youtu.be/7VQe6Qm1MQk) <BR> 
+[MECM Administrator Training Video](https://youtu.be/xWAgeJCdgto) <BR> 
+<BR>
 [Offline Instructions](https://github.com/mattnovitsch/MECM/blob/master/MECMAdministratorDashboard.docx)

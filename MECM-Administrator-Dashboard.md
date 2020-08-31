@@ -1,5 +1,5 @@
 **Last Updated 8/31/2020**<BR>
-I've added Hardware and Software Inventory as the last two pages of the dashboard. Enabling Volume (Win_32) in your default hardware inventory is required to get the information to display correctly.
+I've added Hardware and Software Inventory as the last two pages of the dashboard. Enabling Volume (Win_32) in your default hardware inventory is required to get the information to display correctly. You can download the mof that enables it for you or you can enable it yourself.
 
 **Summary:**<br>
 This dashboard will present the following information:

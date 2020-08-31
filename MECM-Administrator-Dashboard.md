@@ -13,9 +13,11 @@ This dashboard will present the following information:
 * System Security
 * Bitlocker Status
 * Deployed Configuration Baseline and Configuration Items
-* Default Hardware Inventory and Custom Hardware Inventory
+* Default Hardware Inventory classes and Custom Hardware Inventory classes
 * List of Maintenance Tasks and schedules
 * Application Summary
+* Software Inventory
+* Hardware Inventory
 
 This is meant to be used for MECM Administrator overview along with some details for the management.<br><br>
 
@@ -26,6 +28,7 @@ This is meant to be used for MECM Administrator overview along with some details
 * [MECM Administrator Dashboard.pbit](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.pbit)
 * Enabled [Device Guard](https://github.com/mattnovitsch/MECM/blob/master/Device%20Guard.mof) in [Hardware Inventory](https://techcommunity.microsoft.com/t5/configuration-manager-archive/managing-windows-10-device-guard-with-configuration-manager/ba-p/273780)
 * [Dashboard Workstation Configuration Items](https://github.com/mattnovitsch/MECM/blob/master/Dashboard%20Workstation%20Configuration%20Items.cab)
+* Enabled [Volume (Win32_Volume)](https://github.com/mattnovitsch/MECM/blob/master/Volume.mof) in Hardware Inventory.
 
 **How to install:**<br>
 First thing we need to do is get the collection(s) that you are targeting with your software update groups. Open the [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql) file in SQL Server Management Studio or your preferred SQL Editor. You will need to change the FILENAME path to your desired location. Select **Edit > Find and Replace > Quick Replace**. In the **Find...** box put in CM_NOV which is my MECM lab database. In the **Replace...** box put in your MECM Database name, this should be CM_ plus your site code. Click the **Replace All** button the right of the tab(there should be 58 items replaced). Change NOV000015 to the collection(s) of your workstations. Change NOV000016 to the collection(s) of your servers. Change SMSDM003 to the collection(s) of your Windows Defender and other updates. Please note if you want to add more than one collection for your workstations add a comma between the two collections. An example of multiple collections is below.<br><br>
@@ -93,7 +96,7 @@ Your "Baseline & Items" page displays the current status of your configuration b
 Your "HWInventoryEnabled" page displays the current status of your hardware inventory and any customizations that you have deployed to your collections in your environment.<br>
 
 
-![](https://github.com/mattnovitsch/MECM/blob/master/MECM-HWInventory.JPG)
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-HWInventoryClasses.JPG)
 <br>
 Your "MaintenanceTasks" page displays the current status of your maintenance tasks in your environment.<br>
 
@@ -104,6 +107,16 @@ Your "AppSummary" page displays the current status of your Applications deployme
 
 
 ![](https://github.com/mattnovitsch/MECM/blob/master/MECM-AppSummary.JPG)
+<br>
+Your "SWInventory" page displays the current software inventory in your environment, this could be useful for determining what licensing you need or will need.<br>
+
+
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-SWInventory.JPG)
+<br>
+Your "HWInventory" page displays the current hardware inventory in your environment, this could be useful for determining tech refreshes needed or will need in the near future.<br>
+
+
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-HWInventory.JPG)
 <br>
 Finally, please remember to save the file to your desired location so you don’t have to make the changes to the template every time. Open your file with the PBI extension next time and click the refresh button, you will be good to go then.
 <br><br>

@@ -1,6 +1,5 @@
-**Last Updated 8/13/2020**<BR>
-I have changed the name from System Center Configuration Manager to Microsoft Endpoint Configuration Manager. I have updated the [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql)
-and the [MECM Administrator Dashboard.pbit](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.pbit) as part of this change. I also made some minor changes to the Template when it comes to have Zero values. It will now display 0 instead of the word (Blank). 
+**Last Updated 8/31/2020**<BR>
+I've added Hardware and Software Inventory as the last two pages of the dashboard. Enabling Volume (Win_32) in your default hardware inventory is required to get the information to display correctly.
 
 **Summary:**<br>
 This dashboard will present the following information:

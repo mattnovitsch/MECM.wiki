@@ -1,8 +1,5 @@
-**Update 9/1/2020** <BR>
-My apologies, I forgot to update the SQL script file and the Power BI Template yesterday, it has been updated as of today.
-
-**Last Updated 8/31/2020**<BR>
-I've added Hardware and Software Inventory as the last two pages of the dashboard. Enabling Volume (Win_32) in your default hardware inventory is required to get the information to display correctly. You can download the mof that enables it for you or you can enable it yourself.
+**Update 9/11/2020** <BR>
+This update was for Configuration Baseline and Configuration Items Page. You will now get the percentages of the baselines as a whole or you can select the individual one that you are looking at. This came from the training I have been providing for my customers and the questions about it. I also got some on the Software Inventory report about software usage not just installed. I was able to get data with that but you have to have software metering on to collect that data.
 
 **Summary:**<br>
 This dashboard will present the following information:
@@ -19,6 +16,7 @@ This dashboard will present the following information:
 * List of Maintenance Tasks and schedules
 * Application Summary
 * Software Inventory
+* Software Usage
 * Hardware Inventory
 
 This is meant to be used for MECM Administrator overview along with some details for the management.<br><br>
@@ -31,6 +29,8 @@ This is meant to be used for MECM Administrator overview along with some details
 * Enabled [Device Guard](https://github.com/mattnovitsch/MECM/blob/master/Device%20Guard.mof) in [Hardware Inventory](https://techcommunity.microsoft.com/t5/configuration-manager-archive/managing-windows-10-device-guard-with-configuration-manager/ba-p/273780)
 * [Dashboard Workstation Configuration Items](https://github.com/mattnovitsch/MECM/blob/master/Dashboard%20Workstation%20Configuration%20Items.cab)
 * Enabled [Volume (Win32_Volume)](https://github.com/mattnovitsch/MECM/blob/master/Volume.mof) in Hardware Inventory.
+* Enable Software Metering for at least one application you are looking to monitor.(\Assets and Compliance\Overview\Software Metering)
+* Enable Software Meeting in the Client Setting.
 
 **How to install:**<br>
 First thing we need to do is get the collection(s) that you are targeting with your software update groups. Open the [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql) file in SQL Server Management Studio or your preferred SQL Editor. You will need to change the FILENAME path to your desired location. Select **Edit > Find and Replace > Quick Replace**. In the **Find...** box put in CM_NOV which is my MECM lab database. In the **Replace...** box put in your MECM Database name, this should be CM_ plus your site code. Click the **Replace All** button the right of the tab(there should be 58 items replaced). Change NOV000015 to the collection(s) of your workstations. Change NOV000016 to the collection(s) of your servers. Change SMSDM003 to the collection(s) of your Windows Defender and other updates. Please note if you want to add more than one collection for your workstations add a comma between the two collections. An example of multiple collections is below.<br><br>
@@ -114,6 +114,11 @@ Your "SWInventory" page displays the current software inventory in your environm
 
 
 ![](https://github.com/mattnovitsch/MECM/blob/master/MECM-SWInventory.JPG)
+<br>
+Your "SWUsage" page displays the current software used in your environment, this could be useful for determining software used .<br>
+
+
+![](https://github.com/mattnovitsch/MECM/blob/master/MECM-SWUsage.JPG)
 <br>
 Your "HWInventory" page displays the current hardware inventory in your environment, this could be useful for determining tech refreshes needed or will need in the near future.<br>
 

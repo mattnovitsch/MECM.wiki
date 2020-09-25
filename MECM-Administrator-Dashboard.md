@@ -1,8 +1,5 @@
-**Emergency Update 9/12/2020**<BR>
-I tried deploying this to a customer of mine and was getting an error. It turned out that they never had a customer inventory created so the view for the report wasn't there which caused the dashboard not to load. I added some logic in to check if that exists or not and it works now. Please redownload the [MECM Administrator Dashboard.sql](https://github.com/mattnovitsch/MECM/blob/master/MECM%20Administrator%20Dashboard.sql) to receive the update.
-
-**Update 9/11/2020** <BR>
-This update was for Configuration Baseline and Configuration Items Page. You will now get the percentages of the baselines as a whole or you can select the individual one that you are looking at. This came from the training I have been providing for my customers and the questions about it. I also got some on the Software Inventory report about software usage not just installed. I was able to get data with that but you have to have software metering on to collect that data.
+**Update 9/25/2020** <BR>
+Minor updates to the template and the SQL install file. These changes were specifically for Configuration Baselines and Configuration Item Dashboard. Added some additional details and corrected a calculation error for the percentages. Also did some enhancements to the loading of the data and other clean up to increase performance.
 
 **Summary:**<br>
 This dashboard will present the following information:

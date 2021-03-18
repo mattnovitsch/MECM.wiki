@@ -1,4 +1,4 @@
-Below is the sample code to remove default applications on your Windows 10 devices.<BR><BR>
+Below is the sample code to remove default applications on your Windows 10 devices. This PowerShell script works great for removing default applications via Microsoft Endpoint Configuration Manager, Intune, or Group Policy.<BR><BR>
 #3D Builder:<BR>
 Get-AppxPackage Microsoft.Microsoft3DViewer | Remove-AppxPackage<BR>
 <BR>

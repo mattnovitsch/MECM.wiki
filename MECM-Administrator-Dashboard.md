@@ -1,5 +1,5 @@
-**Update 9/25/2020** <BR>
-Minor updates to the template and the SQL install file. These changes were specifically for Configuration Baselines and Configuration Item Dashboard. Added some additional details and corrected a calculation error for the percentages. Also did some enhancements to the loading of the data and other clean up to increase performance.
+**Update 6/9/2021** <BR>
+Minor updates to the template to add the Windows 10 versions.
 
 **Summary:**<br>
 This dashboard will present the following information:
